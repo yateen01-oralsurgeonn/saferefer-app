@@ -6,6 +6,8 @@ Updated 20 Nov 2026 (T13) to match the built app. Items marked `[FILL]` need rea
 
 ### SafeRefer: letters and briefs for professionals, without sending the client's identity to the cloud
 
+**Built by a practising dentist in India for his own referral letters, and reviewed by a practising CA and advocate.** While building it, we found that `ONLY_ON_DEVICE` in the Firebase AI Logic web SDK (13.4.0) sends the call to the cloud when the browser has no on-device model. SafeRefer checks that Gemini Nano is really there before every redaction call. Without Nano, it switches to manual mode with no network call, and a test proves zero requests.
+
 **The problem.** Doctors, accountants and lawyers paste client notes into chatbots to get a letter drafted. The client's name, phone number and family details go with the note.
 
 **What SafeRefer does.** SafeRefer is a web app for Chrome. A dentist, a chartered accountant or an advocate types or pastes a note. The note is cleaned inside the browser first: names, phone numbers, IDs, dates and addresses are replaced with labels. The user sees the cleaned text side by side with the original and approves it. Only then does the hidden text go to the cloud, which writes the letter: a referral letter, a case summary for a specialist CA, or a brief to senior counsel. The browser puts the real names back into the finished letter and checks it against the original note.
