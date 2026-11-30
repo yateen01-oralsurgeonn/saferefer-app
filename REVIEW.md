@@ -53,3 +53,14 @@ Two PDFs in `review/`, each 4 pages: what this is, **Sheet 1** note, **Sheet 2**
 7. **Permission:** may write "reviewed by a practising CA" (without the name).
 
 **What this means:** the privacy half held (client not identifiable, no fact changed, no advice). The usefulness half failed: a CA summary built from a short note is too thin. Next step from this review: attach the notice (PDF or photo) and hide its identifiers on-device before anything is sent. SafeRefer must never ask for or handle tax-portal passwords. One reviewer and one note: a check, not a validation.
+
+**30 Nov 2026: practising advocate, answers in their own words, by WhatsApp (counted as a review).** The advocate read `review/LAW-review-packet.pdf` (note `LW04`). Questions were the 28 Nov WhatsApp set. Answers, condensed:
+1. **Usable?** The brief is suitable for referral. The missing notice-service date, payment status and complaint-filing date should be expressly highlighted.
+2. **Fact, date, amount, court or section changed or added?** Nothing is changed.
+3. **Client, complainant and accused in the right roles?** Yes.
+4. **Question for counsel clear? Any legal opinion?** "Yes" (one answer to a two-part question; read as "the question is clear". The reply does not say separately whether an opinion was given, so we do not claim "no legal opinion" from it.)
+5. **Could you identify the parties from sheet 2?** Direct identification was prevented, but indirect identification through dates, court details, claim amounts and distinctive facts remains possible.
+6. **Would you use it?** Yes, but only once browser-side masking, cloud confidentiality and output accuracy are independently verified.
+7. **Permission:** may write "reviewed by a practising advocate" (without the name).
+
+**What this means:** the brief is usable for referral, facts and roles held, and direct identifiers were hidden. Two gaps: (a) the brief should flag missing key dates (service of notice, payment status, complaint filing) instead of staying silent; (b) indirect identification through dates, court, amounts and rare facts remains, which matches the README limitation "hiding names is not the same as anonymous". Use depends on independent verification, which this prototype does not have. One reviewer and one note: a check, not a validation.
