@@ -42,3 +42,14 @@ Two PDFs in `review/`, each 4 pages: what this is, **Sheet 1** note, **Sheet 2**
 ## Results
 **20 Nov 2026: two sets of written answers arrived by WhatsApp (one for the CA sheet, one for the advocate sheet). They are NOT counted as a professional review.** They read like an AI chat assistant's output, not a practising CA's or advocate's: identical structure, "Usable with small edits" for both with the same sentence, "Follow-up questions could include...", a footnote marker, and generic points ("minor adjustments might be needed to fit specific specialist requirements", "details about the nature of the demand ... could be crucial"). Two earlier replies from the same source said "I don't see a SafeRefer sheet attached in this chat". What the answers say, for the record: usable with small edits; no fact wrong or added; no tax or legal opinion; roles correct; the sheet-2 text does not identify the client or parties; would use the tool.
 **What the README may say:** "reviewed by the builder only" unless a named, real professional confirms in their own words. Do not write "reviewed by a practising CA / advocate" on the strength of these answers. To get a real review: send the PDFs to the person directly (not through an assistant) and ask for answers in their own words, two lines each.
+
+**30 Nov 2026: practising CA, answers in their own words, by WhatsApp (counted as a review).** The CA read `review/CA-review-packet.pdf` (note `CA01`). Answers, condensed:
+1. **Usable?** Not usable as it is. The letter is "very basic" and does not help a specialist understand the case. Suggestion: an option to attach the notice itself.
+2. **Facts changed or added?** None. Amounts, dates, sections, forms and assessment year are correct.
+3. **Tax advice?** None.
+4. **What a specialist asks first:** the full notice, the filed return in detail, and the trail of notices and replies, to judge whether a rectification is possible. The specialist would also need portal access to the filed return and notice trail.
+5. **Could you tell who the client is from sheet 2?** "Not at all."
+6. **Would you use it?** Not in this form: the letter does not carry enough case detail.
+7. **Permission:** may write "reviewed by a practising CA" (without the name).
+
+**What this means:** the privacy half held (client not identifiable, no fact changed, no advice). The usefulness half failed: a CA summary built from a short note is too thin. Next step from this review: attach the notice (PDF or photo) and hide its identifiers on-device before anything is sent. SafeRefer must never ask for or handle tax-portal passwords. One reviewer and one note: a check, not a validation.

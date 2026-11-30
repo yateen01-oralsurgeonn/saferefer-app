@@ -34,7 +34,7 @@ Updated 20 Nov 2026 (T13) to match the built app. Items marked `[FILL]` need rea
 
 **Where it is going.** SafeRefer's core (redaction, send guard, name restore, fact check, packs) is a separate module so it can be reused. Next it goes into Enamel, the clinic software I build and use in my own dental practice, as the privacy step before any cloud AI sees a patient note. This is planned for after the hackathon; it is not wired in today.
 
-**Data.** All notes in the app, repo and video are synthetic and labelled as such. SafeRefer is a hackathon prototype and gives no medical, tax or legal advice. The CA and advocate letters were reviewed by the builder only.
+**Data.** All notes in the app, repo and video are synthetic and labelled as such. SafeRefer is a hackathon prototype and gives no medical, tax or legal advice. One practising CA read the CA letter: facts correct, no advice, client not identifiable, but too basic to be useful without the notice itself (details in REVIEW.md). The advocate letter was reviewed by the builder only.
 
 **Pre-existing code.** None in this repo. Everything here was built during the hackathon, with the help of Claude (Anthropic) through Claude Code. Enamel is a separate, closed product that existed before; it is not part of this entry.
 
